@@ -1,0 +1,35 @@
+{
+  "headline": "Good Impact & Friends 2026",
+  "quotes": [
+    "Die schönste Geschenkidee des Jahres: 150 Seiten gedruckte Medienvielfalt",
+    "Die einzige gedruckte Ausgabe von Good Impact in diesem Jahr ist ein echtes Sammlerstück: 5 Redaktionen, 25 Geschichten",
+    "Mit dabei: Unsere Recherche zu Deutschlands Lesekrise",
+    "Wir wollen zeigen, dass unabhängiger Journalismus auch anders funktionieren kann – frei von Großverlagen und getragen von einer starken Gemeinschaft aus vielen Tausenden Leser:innen",
+    "",
+    "Mach deinen Liebsten zu Weihnachten eine Freude mit Medien, die inspirieren statt zu frustrieren. Das Heft unter den Baum + KR-Mitgliedschaft oder Medienpass 2.0 dazu. Link in Bio."
+  ],
+  "category": "Sonderpost",
+  "color_scheme": "navy+rosa",
+  "vertical": "kr",
+  "cta_mode": "custom",
+  "num_slides": 6,
+  "created": "20261208",
+  "article_id": null,
+  "caption": "Krautreporter gibt's jetzt auch zum Durchblättern 📖\n\nGood Impact & Friends 2026 ist das erste gedruckte Jahresheft von @goodimpact.eu. Fünf unabhängige Redaktionen, 25 Geschichten. Mit dabei: @missymagazine, @surplusmagazin, @neuenarrative und wir.\n\nVon uns stehen im Heft unsere große Recherche zur Lesekrise (warum Kinder immer schlechter lesen und was eine Hamburger Schule mit 20 Minuten Lesezeit am Tag dagegen tut) und die Frage, warum Menschen die AfD wählen, obwohl sie ihnen schadet.\n\n🎁 Falls dir noch ein Geschenk fehlt: Das Heft passt unter jeden Weihnachtsbaum. Richtig gut wird es mit einer Krautreporter-Mitgliedschaft dazu. Oder mit dem Medienpass 2.0: Damit liest man ein Jahr lang alles Digitale von Good Impact, Krautreporter, @uebermedien, Surplus und Missy Magazine. Einmal zahlen, alles lesen.\n\nHeft und Medienpass gibt's bei @goodimpact.eu, die KR-Mitgliedschaft über den Link in unserer Bio.",
+  "fb_caption": "🎁 Noch auf der Suche nach einem Weihnachtsgeschenk? Good Impact & Friends 2026 ist das erste gedruckte Jahresheft von Good Impact: fünf unabhängige Redaktionen, 25 Geschichten, 150 Seiten Medienvielfalt. Mit dabei sind Missy Magazine, Surplus, Neue Narrative und wir, mit unserer Recherche zu Deutschlands Lesekrise und zur Frage, warum Menschen die AfD wählen, obwohl sie ihnen schadet.\n\n📖 Richtig gut wird das Geschenk mit einer Krautreporter-Mitgliedschaft dazu (krautreporter.de) oder mit dem Medienpass 2.0: ein Jahr lang alle digitalen Inhalte von Good Impact, Krautreporter, Übermedien, Surplus und Missy Magazine. Heft und Medienpass gibt's bei Good Impact: goodimpact.eu",
+  "alt_texts_manual": [
+    "Die schönste Geschenkidee des Jahres: 150 Seiten gedruckte Medienvielfalt. Foto: das Cover von Good Impact & Friends 2026 mit dem Titel „Medienbande“, eine Hand mit fünf Festivalbändchen der beteiligten Redaktionen.",
+    "Die einzige gedruckte Ausgabe von Good Impact in diesem Jahr ist ein echtes Sammlerstück: 5 Redaktionen, 25 Geschichten. Foto: die Krautreporter-Doppelseite „Warum wählen Menschen die AfD, obwohl sie ihnen schadet?“ im Heft.",
+    "Mit dabei: Unsere Recherche zu Deutschlands Lesekrise. Foto: die Doppelseite „Deutschlands Lesekrise, verständlich erklärt“ im Heft.",
+    "Wir wollen zeigen, dass unabhängiger Journalismus auch anders funktionieren kann – frei von Großverlagen und getragen von einer starken Gemeinschaft aus vielen Tausenden Leser:innen. Foto: Heftseiten zur Lesekrise mit einer Deutschlandkarte zur Lesekompetenz von Viertklässler:innen.",
+    "Foto: Doppelseite im Heft mit dem Zitat „Bei uns verlässt kein Kind mehr die Schule, ohne lesen zu können“ und einer Collage lesender Kinder.",
+    "Mach deinen Liebsten zu Weihnachten eine Freude mit Medien, die inspirieren statt zu frustrieren. Das Heft unter den Baum + KR-Mitgliedschaft oder Medienpass 2.0 dazu. Link in Bio. Foto: das Cover von Good Impact & Friends 2026."
+  ],
+  "alt_text_facebook": [
+    "Die schönste Geschenkidee des Jahres: 150 Seiten gedruckte Medienvielfalt. Foto: das Cover von Good Impact & Friends 2026 mit dem Titel „Medienbande“, eine Hand mit fünf Festivalbändchen der beteiligten Redaktionen."
+  ],
+  "render_script": "scripts/render_goodimpact.py",
+  "photo_source": "data/Good_Impact_Magazin_Karussell (eigene Fotos)",
+  "remote_path": "tiles/20261208_good-impact-friends-2026",
+  "remote_path_facebook": "tiles/20261208_good-impact-friends-2026-fb"
+}
